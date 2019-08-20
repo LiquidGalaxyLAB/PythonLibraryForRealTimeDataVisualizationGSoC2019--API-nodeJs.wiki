@@ -2,8 +2,14 @@
 
 MongoDB is a document database with the scalability and flexibility that you want with the querying and indexing that you need
 
+***
+
+
 ### MongoDB Version
 This tutorial installs MongoDB 4.2 Community Edition . For other versions of MongoDB, refer to the corresponding version of the manual.
+
+***
+
 
 ### Platform Support
 
@@ -11,6 +17,9 @@ MongoDB only provides packages for the following 64-bit LTS (long-term support) 
 
 * 16.04 LTS (xenial)
 * 18.04 LTS (bionic)
+
+***
+
 
 ### Installation Guide
 
@@ -54,6 +63,9 @@ Install either the latest stable version of MongoDB.
 ```
 sudo apt-get install -y mongodb-org
 ```
+
+***
+
 
 ### Run MongoDB Community Edition
 
