@@ -2,7 +2,7 @@ Welcome to the PythonLibraryForRealTimeDataVisualizationGSoC2019--API-nodeJs wik
 
 In this wiki I will explain:
 
-* API structure
+* [API structure](https://github.com/LiquidGalaxyLAB/PythonLibraryForRealTimeDataVisualizationGSoC2019--API-nodeJs/wiki/API-Structure)
 * MongoDB
 * Postman
 
