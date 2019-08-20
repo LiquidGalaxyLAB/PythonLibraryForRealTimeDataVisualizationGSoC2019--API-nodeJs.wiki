@@ -16,6 +16,8 @@ Let’s just make a quick intro to REST, to better understand the 4 actions we h
 
 ### Our API's models
 
+![Screenshot from 2019-08-20 23-02-13](https://user-images.githubusercontent.com/36296848/63384269-c80c2900-c39e-11e9-9540-266f495beaa3.png)
+
 I implemented the API with three main models:
 
 * **helpless** composed by: completeName, birthyear, lifeHistory, need, schedule, location and city.
