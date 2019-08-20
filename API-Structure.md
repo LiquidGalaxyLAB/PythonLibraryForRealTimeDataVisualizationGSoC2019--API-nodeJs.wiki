@@ -16,9 +16,11 @@ Let’s just make a quick intro to REST, to better understand the 4 actions we h
 
 ### Our API's models
 
-![Untitled Diagram](https://user-images.githubusercontent.com/36296848/63385048-782e6180-c3a0-11e9-9def-b381724332a1.png)
 
 I implemented the API with three main models:
+
+![Untitled Diagram(1)](https://user-images.githubusercontent.com/36296848/63385157-af047780-c3a0-11e9-8709-94747c66ed81.png)
+
 
 * **helpless** composed by: completeName, birthyear, lifeHistory, need, schedule, location and city.
 
