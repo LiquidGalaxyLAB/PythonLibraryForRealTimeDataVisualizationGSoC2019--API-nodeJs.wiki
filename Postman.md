@@ -32,6 +32,7 @@ To use Postam with this API, once executing this, the MongoDB database and the N
 
 For example, if you want to get all the donors from the database just do:
 
+![Screenshot from 2019-08-20 23-02-13](https://user-images.githubusercontent.com/36296848/63384269-c80c2900-c39e-11e9-9540-266f495beaa3.png)
 
 
 
